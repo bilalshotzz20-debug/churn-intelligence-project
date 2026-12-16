@@ -37,6 +37,8 @@ This project builds a predictive system that answers all three — and quantifie
 
 ---
 
+## 🧩 Project Architecture
+
 churn-intelligence-project/
 ├── data/
 │ ├── telco_churn.csv raw source (7,043 × 21)
@@ -227,6 +229,43 @@ Business analysis	Risk tiers, revenue at risk, ROI quantification
 Dashboarding	3-page Streamlit app
 Reproducibility	Layered parquet snapshots, saved model artifacts, Git
 
+⚠️ Limitations & Next Steps
+Dataset is cross-sectional — add monthly usage logs and support-ticket history for stronger features
 
+Multicollinearity among spend features — production fix: drop redundant ratios or use L1 regularization
 
-## 🧩 Project Architecture
+SMOTE inflates predicted probabilities — add Platt scaling / isotonic calibration
+
+Retention success rate (30%) and offer cost (USD 20) are assumptions — calibrate with A/B test data
+
+📄 Documentation
+reports/business_memo.md — executive recommendation memo
+
+notebooks/01_end_to_end_analysis.ipynb — full reproducible analysis
+
+👤 Author
+Bilal — GitHub: @bilalshotzz20-debug
+
+⭐ If you find this project useful, feel free to star the repo.
+
+text
+
+---
+
+## 🚀 Save & Push
+
+**Option A — from VS Code / Notepad:**
+1. Open `D:\projects\churn-intelligence-project\README.md`
+2. Select all (`Ctrl + A`) → paste the block above → save (`Ctrl + S`)
+
+**Option B — from a notebook cell (one shot):**
+
+```python
+# Cell — overwrite README.md
+readme = r"""
+# 📉 Churn Prediction & Retention Intelligence System
+...paste the same content here...
+"""
+with open(r"D:\projects\churn-intelligence-project\README.md", "w", encoding="utf-8") as f:
+    f.write(readme)
+print("✅ README.md updated")
